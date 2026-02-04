@@ -900,7 +900,7 @@ export type Phase = {
      */
     isLocked: boolean;
     /**
-     * Currency configuration (resolved from reference phase for actual/committed)
+     * Currency configuration (resolved from reference phase for actual/committed/rollup)
      */
     currency?: {
         /**
@@ -3437,7 +3437,7 @@ export type ListActualsData = {
         /**
          * Include related data in the response
          */
-        expands?: Array<'contact' | 'subactual' | 'account' | 'subactual.account'>;
+        expands?: Array<'contact' | 'subactual' | 'account' | 'subactual.account' | 'attachments'>;
         /**
          * ID interpretation mode. Controls how path and query parameter IDs (like lineId, accountId, phaseId) are interpreted - 'user' for human-readable IDs (account codes, phase names), 'system' for database IDs (UUIDs/nanoids). Also affects the format of IDs in responses.
          */
@@ -3627,7 +3627,7 @@ export type GetActualData = {
         /**
          * Include related data in the response
          */
-        expands?: Array<'contact' | 'subactual' | 'account' | 'subactual.account'>;
+        expands?: Array<'contact' | 'subactual' | 'account' | 'subactual.account' | 'attachments'>;
         /**
          * ID interpretation mode. Controls how path and query parameter IDs (like lineId, accountId, phaseId) are interpreted - 'user' for human-readable IDs (account codes, phase names), 'system' for database IDs (UUIDs/nanoids). Also affects the format of IDs in responses.
          */

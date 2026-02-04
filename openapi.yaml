@@ -770,7 +770,7 @@
               type: array
               items:
                 type: string
-                enum: [contact, subactual, account, subactual.account]
+                enum: [contact, subactual, account, subactual.account, attachments]
             style: form
             explode: true
             example: ["contact", "attachments"]
@@ -903,7 +903,7 @@
               type: array
               items:
                 type: string
-                enum: [contact, subactual, account, subactual.account]
+                enum: [contact, subactual, account, subactual.account, attachments]
             style: form
             explode: true
             example: ["contact", "account"]
